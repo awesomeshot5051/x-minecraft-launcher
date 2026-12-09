@@ -28,7 +28,7 @@ export const config = {
   // set this to your own repo!
   publish: [{
     provider: 'github',
-    owner: 'voxelum',
+    owner: 'awesomeshot5051',
     repo: 'x-minecraft-launcher',
   }],
   files: [{
